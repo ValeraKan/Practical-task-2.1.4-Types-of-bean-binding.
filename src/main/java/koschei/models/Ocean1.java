@@ -6,8 +6,15 @@ import org.springframework.stereotype.Component;
 @Component
 public class Ocean1 {
 
-    @Autowired
     private Island2 island;
+
+    public Ocean1() {
+    }
+
+    @Autowired
+    public void setIsland(Island2 island) {
+        this.island = island;
+    }
 
     @Override
     public String toString() {
